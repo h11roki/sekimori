@@ -176,9 +176,9 @@ dependencies = [
 
 [[package]]
 name = "github-actions-expressions"
-version = "1.32.0"
+version = "1.33.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f34a40a4d1849384a8040a917d41b0c6498d0e00d5a50e62b6c4f6c7a61cdf03"
+checksum = "477b9df66a59613cf925c556a6dc406b6a3c74f2effafa5a24c8a25ccd38ddde"
 dependencies = [
  "serde_json",
  "subfeature",
@@ -187,9 +187,9 @@ dependencies = [
 
 [[package]]
 name = "github-actions-models"
-version = "1.32.0"
+version = "1.33.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf6df0d8390295ad69e7f92c4f7bb39ebbead27e9d401e882627660a9cbadf7b"
+checksum = "00e28b0739c4b7e35cdebd1909af9bac8311ac3a9283f8f41d11763e78da5851"
 dependencies = [
  "indexmap",
  "self_cell",
@@ -457,9 +457,9 @@ checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
 
 [[package]]
 name = "subfeature"
-version = "1.32.0"
+version = "1.33.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b629cab8906895d8bd52d01b38c272f0a70ca69a8dbd0ef204742122301bc088"
+checksum = "814d68b91393720fbd278cf00d5942972ccce4a0e6b8f54824b11a3518c1f67f"
 dependencies = [
  "memchr",
  "regex",
@@ -574,9 +574,9 @@ dependencies = [
 
 [[package]]
 name = "tree-sitter-iter"
-version = "1.32.0"
+version = "1.33.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b12173ded2536b8fd9cfd5c0982314de59f569e37a2926ebc6a569b4c827bc77"
+checksum = "0b991e8d7322ce6919b18b61730646910dbdb8497152dc3127a71fc09218a1ad"
 dependencies = [
  "tree-sitter",
 ]
@@ -639,9 +639,9 @@ dependencies = [
 
 [[package]]
 name = "yamlpath"
-version = "1.32.0"
+version = "1.33.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba8c521d118703eddaca5fa0252a44e279f3a14df3e23fc61e53d40923d46e6e"
+checksum = "62ce3b0b612d1d72bbc8a6c125cf593125d4d1da202a277fd5c42e80396a1205"
 dependencies = [
  "line-index",
  "self_cell",
